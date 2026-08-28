@@ -1,0 +1,6 @@
+{
+  "name": "Módulo de IA - CTC",
+  "description": "Plataforma educativa interactiva con rutas de aprendizaje de IA para estudiantes de secundaria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
